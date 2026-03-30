@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Shemdi🥰| 02.04.2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-love: #ff4d6d;
+            --secondary-love: #c9184a;
+            --bg-dark: #2d0016;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--bg-dark) 0%, #590d22 100%);
+            color: #fff;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Floating Hearts Background */
+        .heart-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: clamp(3rem, 10vw, 6rem);
+            color: var(--primary-love);
+            margin: 0;
+            filter: drop-shadow(0 0 10px rgba(255, 77, 109, 0.5));
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Animated Heart Placeholders (Instead of Photos) */
+        .visual-section {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .heart-box {
+            width: 250px;
+            height: 250px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid var(--primary-love);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            backdrop-filter: blur(5px);
+        }
+
+        .big-heart {
+            font-size: 80px;
+            filter: drop-shadow(0 0 20px var(--primary-love));
+        }
+
+        /* Love Letter */
+        .letter {
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 30px;
+            margin: 20px;
+            border: 1px solid rgba(255, 77, 109, 0.3);
+            line-height: 1.8;
+            text-align: center;
+        }
+
+        .letter h2 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--primary-love);
+            font-size: 2.5rem;
+        }
+
+        footer {
+            padding: 50px;
+            opacity: 0.5;
+            font-size: 0.8rem;
+        }
+
+        /* Floating Animation for script */
+        .floating-heart {
+            position: absolute;
+            animation: moveUp 4s linear infinite;
+            opacity: 0;
+        }
+
+        @keyframes moveUp {
+            0% { transform: translateY(0); opacity: 1; }
+            100% { transform: translateY(-100px); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="heart-bg" id="heartContainer"></div>
+
+    <header>
+        <p style="letter-spacing: 5px; text-transform: uppercase; color: var(--primary-love);">April 02 • Sweet Sixteen</p>
+        <h1>Shreya</h1>
+        <p style="font-style: italic; opacity: 0.8; margin-top: 10px;">You are the most beautiful part of my world.</p>
+    </header>
+
+    <div class="visual-section">
+        <div class="heart-box">
+            <span class="big-heart">❤️</span>
+        </div>
+        <div class="heart-box">
+            <span class="big-heart">💖</span>
+        </div>
+    </div>
+
+    <div class="letter">
+        <h2>To My Bestest Friend</h2>
+        <p>
+            Happy 16th Birthday, Shreya! 🎂<br>
+            They say 16 is a magical age, but for me, every moment I spend talking to you is magic. 
+            I know we've both been busy with our Class 10 goals, but today is all about you. 
+            You're the kindest, most amazing person I know, and I'm so lucky to have you. 
+            May this year be as bright and beautiful as your smile.
+        </p>
+        <p style="font-family: 'Dancing Script'; font-size: 1.5rem; color: var(--primary-love);">
+            Forever Your Bestu.
+        </p>
+    </div>
+
+    <footer>
+        Handcrafted for Shreya’s 16th • 2026-By Sparsh
+    </footer>
+
+    <script>
+        // Background Heart Generator
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.style.position = 'fixed';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.top = '100vh';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            heart.style.opacity = Math.random();
+            heart.style.transition = 'transform ' + (Math.random() * 3 + 2) + 's linear';
+            
+            document.getElementById('heartContainer').appendChild(heart);
+
+            setTimeout(() => {
+                heart.style.transform = 'translateY(-110vh) rotate(' + (Math.random() * 360) + 'deg)';
+            }, 100);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        setInterval(createHeart, 200);
+    </script>
+</body>
+</html>
